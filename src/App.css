@@ -1,0 +1,149 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 24px;
+  background: radial-gradient(circle at top, rgba(24, 118, 242, 0.16), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(79, 70, 229, 0.14), transparent 30%),
+    var(--page-bg);
+  color: var(--text);
+}
+
+.country-list {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.subtitle {
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 2.4vw, 3rem);
+  color: var(--text-h);
+}
+
+.country-card,
+.state-card {
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.82);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.entity-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.state-header {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 14px;
+  border-radius: 16px;
+}
+
+.entity-header h2,
+.entity-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--text-h);
+}
+
+.entity-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  font: inherit;
+  padding: 10px 16px;
+  transition: transform 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button.primary {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #fff;
+}
+
+button.danger {
+  background: rgba(248, 113, 113, 0.18);
+  color: #fecaca;
+}
+
+button.small {
+  padding: 6px 12px;
+  font-size: 0.9rem;
+}
+
+.no-items,
+.empty-state {
+  border-radius: 16px;
+  padding: 18px;
+  margin-top: 16px;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.city-section {
+  margin-top: 16px;
+}
+
+.city-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.city-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.city-row span {
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
+@media (max-width: 768px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .entity-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
